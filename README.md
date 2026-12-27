@@ -44,7 +44,7 @@ https://notebooklm.link.google/2WVPjmzOVYLu
  ## Vídeo
 
   
-https://notebook.google.com/notebook/5a2e0ba5-4216-47d2-804d-34296e2c8325
+https://notebooklm.link.google/W06hha9e0hdP
 
 
 ## NotebookLM
