@@ -40,4 +40,8 @@ As ideias de Turing sobre máquinas capazes de aprender e interagir por meio da 
 
 ---
 
+
+<img width="6033" height="5137" alt="NotebookLM Mind Map (1)" src="https://github.com/user-attachments/assets/5d1540eb-cf76-466d-81fb-d4006878003d" />
+
+
 *Projeto de pesquisa e aprendizado sobre Alan Turing, sua história e suas contribuições para os fundamentos da Inteligência Artificial.*
