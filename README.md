@@ -1,2 +1,43 @@
 # Alan-Turing-e-os-Fundamentos-da-Intelig-ncia-Artificial
-Estudo sobre Alan Turing, sua história e suas contribuições para  Inteligência Artificial. Utilizei o NotebookLM para pesquisar o tema, encontrar fontes e criar apresentações, mapas mentais e vídeos para facilitar o aprendizado.
+
+## Objetivo
+
+Este projeto tem como objetivo conhecer melhor a história de Alan Turing, suas ideias e contribuições para o desenvolvimento da Inteligência Artificial, entendendo como seus estudos influenciaram as tecnologias que utilizamos atualmente.
+
+Para realizar a pesquisa, utilizei o NotebookLM como ferramenta de apoio, buscando informações, consultando fontes e criando materiais como apresentações, mapas mentais e vídeos para facilitar o aprendizado.
+
+## Fontes utilizadas
+
+As fontes foram selecionadas em sites, na Wikipédia, em livros e em conteúdos de pessoas e canais que geralmente acompanho durante meus estudos.
+
+## Comportamento do NotebookLM
+
+O NotebookLM apresentou respostas organizadas e explicativas, utilizando as fontes adicionadas como base para a pesquisa.
+
+## Perguntas e respostas
+
+### 1. O que é o Teste de Turing e qual era seu objetivo?
+
+O Teste de Turing, originalmente chamado de Jogo da Imitação, foi proposto para avaliar se uma máquina consegue imitar o comportamento humano em uma conversa. Sua ideia era tornar mais objetiva a discussão sobre a capacidade das máquinas de pensar.
+
+### 2. Como as ideias de Alan Turing influenciaram o desenvolvimento das inteligências artificiais atuais?
+
+Seus estudos sobre computabilidade, máquinas treináveis e aprendizado contribuíram para os fundamentos teóricos da computação e para o desenvolvimento de conceitos relacionados à Inteligência Artificial.
+
+### 3. Qual é a relação entre os estudos de Alan Turing e tecnologias como ChatGPT e outros modelos de linguagem?
+
+As ideias de Turing sobre máquinas capazes de aprender e interagir por meio da linguagem possuem relação conceitual com os modelos modernos de linguagem, embora as tecnologias atuais tenham evoluído muito além de suas propostas originais.
+
+## Materiais produzidos
+
+- Apresentações
+- Mapas mentais
+- Vídeos educativos
+
+## NotebookLM
+
+[Link do notebook compartilhado](INSIRA_AQUI_O_LINK)
+
+---
+
+*Projeto de pesquisa e aprendizado sobre Alan Turing, sua história e suas contribuições para os fundamentos da Inteligência Artificial.*
