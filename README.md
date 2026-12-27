@@ -30,7 +30,9 @@ As ideias de Turing sobre máquinas capazes de aprender e interagir por meio da 
 
 ## Materiais produzidos
 
-- Apresentação
+- ## Apresentação
+
+https://notebooklm.link.google/2WVPjmzOVYLu
 - ## Mapas mentais
 <img width="6033" height="5137" alt="NotebookLM Mind Map (1)" src="https://github.com/user-attachments/assets/5d1540eb-cf76-466d-81fb-d4006878003d" />
 
