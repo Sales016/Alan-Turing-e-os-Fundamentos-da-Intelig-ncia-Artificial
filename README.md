@@ -41,7 +41,7 @@ https://notebooklm.link.google/2WVPjmzOVYLu
 <img width="6033" height="5137" alt="NotebookLM Mind Map (1)" src="https://github.com/user-attachments/assets/5d1540eb-cf76-466d-81fb-d4006878003d" />
 
 
-- Vídeo
+- ## Vídeo
 
   
 https://notebook.google.com/notebook/5a2e0ba5-4216-47d2-804d-34296e2c8325
@@ -49,7 +49,7 @@ https://notebook.google.com/notebook/5a2e0ba5-4216-47d2-804d-34296e2c8325
 
 ## NotebookLM
 
-[Link do notebook compartilhado](INSIRA_AQUI_O_LINK)
+https://notebook.google.com/notebook/5a2e0ba5-4216-47d2-804d-34296e2c8325
 
 ---
 
