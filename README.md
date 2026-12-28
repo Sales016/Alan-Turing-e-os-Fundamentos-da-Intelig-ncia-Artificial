@@ -20,32 +20,32 @@ O NotebookLM apresentou respostas organizadas e explicativas, utilizando as font
 O Teste de Turing, originalmente chamado de Jogo da Imitação, foi proposto para avaliar se uma máquina consegue imitar o comportamento humano em uma conversa. Sua ideia era tornar mais objetiva a discussão sobre a capacidade das máquinas de pensar.
 
 **Fontes:**
-- [Computing Machinery and Intelligence (1950) - Edward Frenkel](https://www.frenkel.com/)
-- [Computing Machinery and Intelligence (1950) - HEAL-Link](https://heal-link.gr/)
-- [Alan Turing - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/turing/)
-- [Turing's Test, a Beautiful Thought Experiment - arXiv](https://arxiv.org/)
+- https://abacus.heal-link.gr/search/publication?pid=10.7551%2Fmitpress%2F12274.003.0016
+- https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence
+- https://www.edwardfrenkel.com/turing-intelligence.pdf
+- https://en.wikipedia.org/wiki/Computing_Machinery_and_Intelligence
 
 ### 2. Como as ideias de Alan Turing influenciaram o desenvolvimento das inteligências artificiais atuais?
 
 Seus estudos sobre computabilidade, máquinas treináveis e aprendizado contribuíram para os fundamentos teóricos da computação e para o desenvolvimento de conceitos relacionados à Inteligência Artificial.
 
 **Fontes:**
-- [Intelligent Machinery - Alan M. Turing](https://www.turingarchive.org/)
-- [Unorganized Machines - ResearchGate](https://www.researchgate.net/)
-- [Turing's Connectionism: An Investigation of Neural Network Architectures - Google Books](https://books.google.com/)
-- [Alan Turing's Ideas Still Influence Research - ETH Zurich](https://ethz.ch/)
-- [The Church-Turing Thesis - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/church-turing/)
+- https://www.researchgate.net/publication/236200345_Unorganized_Machines
+- https://www.researchgate.net/publication/346837494_Computing_Machinery_and_Intelligence_1950
+- https://keymerlab.nl/www/wp-content/uploads/2020/10/Copeland_1999__Turing_sForgottenIdeasCS.pdf
+- https://compucology.net/unorganized
+- https://plato.stanford.edu/entries/turing/
 
 ### 3. Qual é a relação entre os estudos de Alan Turing e tecnologias como ChatGPT e outros modelos de linguagem?
 
 As ideias de Turing sobre máquinas capazes de aprender e interagir por meio da linguagem possuem relação conceitual com os modelos modernos de linguagem, embora as tecnologias atuais tenham evoluído muito além de suas propostas originais.
 
 **Fontes:**
-- [Alan Turing - Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/turing/)
-- [Computing Machinery and Intelligence (1950)](https://www.frenkel.com/)
-- [Unorganized Machines and the Brain - Compucology](https://compucology.net/)
-- [The Incomputable Alan Turing - arXiv](https://arxiv.org/)
-- [Alan Turing's Ideas Still Influence Research - ETH Zurich](https://ethz.ch/)
+- https://www.youtube.com/watch?v=xzhMZT3BrL0
+- https://keymerlab.nl/www/wp-content/uploads/2020/10/Copeland_1999__Turing_sForgottenIdeasCS.pdf
+- https://www.researchgate.net/publication/226972401_Alan_Turing_and_the_Mathematical_Objection
+- https://en.wikipedia.org/wiki/Unorganized_machine
+- https://www.researchgate.net/publication/333994449_Turinga_propozycja_testu_dla_papierowej_maszyny_szachowej_z_1948_roku_jako_prototyp_dla_testu_Turinga
 
 ## Materiais produzidos
 
